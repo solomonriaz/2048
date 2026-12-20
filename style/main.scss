@@ -468,8 +468,48 @@ hr {
   float: right;
 }
 
+.coach {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+
+  button {
+    @include button;
+    flex: none;
+    margin-left: 10px;
+    border: 0;
+    font: inherit;
+    font-weight: bold;
+    line-height: 40px;
+    cursor: pointer;
+  }
+}
+
+.coach-status {
+  flex: 1;
+  margin: 0;
+  line-height: 20px;
+}
+
+.coach-message {
+  display: block;
+  font-weight: bold;
+
+  &.best, &.good {
+    color: #4f7a3a;
+  }
+
+  &.mistake {
+    color: #a85a00;
+  }
+
+  &.blunder {
+    color: #c0341d;
+  }
+}
+
 .game-explanation {
-  margin-top: 50px;
+  margin-top: 30px;
 }
 
 @include smaller($mobile-threshold) {
@@ -524,6 +564,11 @@ hr {
     display: block;
     box-sizing: border-box;
     margin-top: 2px;
+  }
+
+  .coach button {
+    padding: 0 12px;
+    margin-left: 6px;
   }
 
   // Render the game field at the right width

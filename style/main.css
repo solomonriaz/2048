@@ -530,8 +530,44 @@ hr {
   text-align: center;
   float: right; }
 
+.coach {
+  display: flex;
+  align-items: center;
+  margin-top: 20px; }
+  .coach button {
+    display: inline-block;
+    background: #8f7a66;
+    border-radius: 3px;
+    padding: 0 20px;
+    text-decoration: none;
+    color: #f9f6f2;
+    height: 40px;
+    line-height: 42px;
+    flex: none;
+    margin-left: 10px;
+    border: 0;
+    font: inherit;
+    font-weight: bold;
+    line-height: 40px;
+    cursor: pointer; }
+
+.coach-status {
+  flex: 1;
+  margin: 0;
+  line-height: 20px; }
+
+.coach-message {
+  display: block;
+  font-weight: bold; }
+  .coach-message.best, .coach-message.good {
+    color: #4f7a3a; }
+  .coach-message.mistake {
+    color: #a85a00; }
+  .coach-message.blunder {
+    color: #c0341d; }
+
 .game-explanation {
-  margin-top: 50px; }
+  margin-top: 30px; }
 
 @media screen and (max-width: 520px) {
   html, body {
@@ -569,6 +605,10 @@ hr {
     display: block;
     box-sizing: border-box;
     margin-top: 2px; }
+
+  .coach button {
+    padding: 0 12px;
+    margin-left: 6px; }
 
   .game-container {
     margin-top: 17px;

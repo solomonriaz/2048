@@ -138,6 +138,7 @@ GameManager.prototype.move = function (direction) {
   var vector     = this.getVector(direction);
   var traversals = this.buildTraversals(vector);
   var moved      = false;
+  var before     = this.grid.serialize().cells;
 
   // Save the current tile positions and remove merger information
   this.prepareTiles();
@@ -187,6 +188,7 @@ GameManager.prototype.move = function (direction) {
     }
 
     this.actuate();
+    this.inputManager.emit("moved", { cells: before, direction: direction });
   }
 };
 

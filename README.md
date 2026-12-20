@@ -5,6 +5,12 @@ Made just for fun. [Play it here!](http://gabrielecirulli.github.io/2048/)
 
 The official app can also be found on the [Play Store](https://play.google.com/store/apps/details?id=com.gabrielecirulli.app2048) and [App Store!](https://itunes.apple.com/us/app/2048-by-gabriele-cirulli/id868076805)
 
+### The coach
+
+This fork has a coach that grades your moves like a chess engine: *best*, *good*, *mistake* or *blunder*, with your accuracy over the whole game. It does not tell you what to do unless you ask for a *Hint*, or let it play with *Autoplay*.
+
+It looks at every tile that could appear over the next moves (an [expectimax](https://en.wikipedia.org/wiki/Expectiminimax) search) and compares the average outcomes. See [js/coach.js](js/coach.js). Run its tests with `node --test`.
+
 ### Contributions
 
 [Anna Harren](https://github.com/iirelu/) and [sigod](https://github.com/sigod) are maintainers for this repository.
